@@ -1,0 +1,25 @@
+body{
+    margin:20px;
+    
+}
+.pro{
+    border-radius: 50px;
+
+    width:150px;
+
+}
+.card{
+    width: 400px;
+    margin:0 auto;
+     background-color: rgb(127, 206, 255);
+
+border-bottom: 5px solid rgb(0, 255, 76);
+    border:ipx dotted blue;
+    padding: 20px;
+    display: flex;
+}
+.teti{
+    border-bottom: 5px solid rgb(0, 255, 76);
+    margin-left: 50px;
+    font-style: italic;
+}
